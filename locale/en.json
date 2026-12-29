@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Stock Bar",
+    "description": "Shows the selected stock's daily change, the total account's daily change, or total holding P/L at the right of the composer status bar, with configurable codes, quantities, cost, percentage / amount, label, and color controls."
+  }
+}
