@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-[![npm](https://img.shields.io/npm/v/dsh-stockbar)](https://www.npmjs.com/package/dsh-stockbar)
+[![npm](https://img.shields.io/npm/v/@geraltlolo/dsh-stockbar)](https://www.npmjs.com/package/@geraltlolo/dsh-stockbar)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![dsh-plugin](https://img.shields.io/badge/dsh-plugin-web-6b7280)](https://github.com/GeraltLolo/dsh-stockbar)
 
@@ -39,15 +39,15 @@
 需要 DeepSeek Harness `0.2.1-rc.2` 或更新版本，以及 Node.js 20+。
 
 ```powershell
-dsh plugin --profile web add dsh-stockbar
+dsh plugin --profile web add '@geraltlolo/dsh-stockbar'
 ```
 
-也可以在 DeepSeek Harness 的 **插件** 页面选择「添加插件」，输入 `dsh-stockbar` 安装，然后启用。
+也可以在 DeepSeek Harness 的 **插件** 页面选择「添加插件」，输入 `@geraltlolo/dsh-stockbar` 安装，然后启用。
 
 > 刚发布的版本可能在 24 小时内不会被自动安装（pnpm 的发布时长策略）。要立即试用指定版本：
 >
 > ```powershell
-> dsh plugin --profile web add dsh-stockbar@0.1.0
+> dsh plugin --profile web add '@geraltlolo/dsh-stockbar@0.1.0'
 > ```
 
 安装后如果页面没有立刻出现插件，刷新页面；宿主未热加载时重启 `dsh web`。

@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-stockbar',
+  id: '@geraltlolo/dsh-stockbar',
   factory(require) {
     const React = require('react')
     const h = React.createElement

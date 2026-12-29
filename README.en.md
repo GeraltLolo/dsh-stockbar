@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-[![npm](https://img.shields.io/npm/v/dsh-stockbar)](https://www.npmjs.com/package/dsh-stockbar)
+[![npm](https://img.shields.io/npm/v/@geraltlolo/dsh-stockbar)](https://www.npmjs.com/package/@geraltlolo/dsh-stockbar)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![dsh-plugin](https://img.shields.io/badge/dsh-plugin-web-6b7280)](https://github.com/GeraltLolo/dsh-stockbar)
 
@@ -39,15 +39,15 @@ Every view can be displayed as a percentage or an amount.
 Requires DeepSeek Harness `0.2.1-rc.2` or newer and Node.js 20+.
 
 ```powershell
-dsh plugin --profile web add dsh-stockbar
+dsh plugin --profile web add '@geraltlolo/dsh-stockbar'
 ```
 
-Or open **Plugins** in DeepSeek Harness, choose **Add plugin**, enter `dsh-stockbar`, then enable it.
+Or open **Plugins** in DeepSeek Harness, choose **Add plugin**, enter `@geraltlolo/dsh-stockbar`, then enable it.
 
 > A just-published version may not be selected automatically within the first 24 hours because of pnpm's release-age policy. To try this exact release immediately:
 >
 > ```powershell
-> dsh plugin --profile web add dsh-stockbar@0.1.0
+> dsh plugin --profile web add '@geraltlolo/dsh-stockbar@0.1.0'
 > ```
 
 Refresh the page after installation if the plugin does not appear immediately; restart `dsh web` if the host does not hot-load it.

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-stockbar",
+  "name": "@geraltlolo/dsh-stockbar",
   "version": "0.1.0",
   "description": "A DeepSeek Harness status-bar widget for selected-stock daily change, total account daily change, and total holding P/L, with configurable labels, colors, and bilingual UI.",
   "license": "MIT",
